@@ -7,7 +7,7 @@ RUN apt-get update && apt-get install -y curl unzip jq nginx gettext-base fail2b
 # CLI VERSION
 ARG CLI_VERSION="2026.11.2"
 # Download Bitwarden CLI
-RUN curl -L https://github.com/bitwarden/clients/releases/download/cli-v${CLI_VERSION}/bw-linux-${CLI_VERSION}.zip -o /tmp/bw.zip
+RUN curl -L https://github.com/bitwarden/clients/releases/download/cli-v${CLI_VERSION}/bw-bit-linux-${CLI_VERSION}.zip -o /tmp/bw.zip
 
 # Unzip the downloaded file
 RUN unzip /tmp/bw.zip -d /tmp
